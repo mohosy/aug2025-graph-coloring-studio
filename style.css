@@ -1,0 +1,134 @@
+:root {
+  --bg: #0a0f18;
+  --panel: #131d2d;
+  --line: #3f5878;
+  --text: #ecf3ff;
+  --muted: #a8bdd9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at 14% 10%, #253f67 0, transparent 35%),
+    radial-gradient(circle at 84% 16%, #43295a 0, transparent 31%),
+    var(--bg);
+}
+
+.app {
+  width: min(96vw, 1250px);
+  margin: 1rem auto;
+  border: 1px solid #466487;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #182841, #131f32);
+  padding: 1rem;
+}
+
+h1, h2 { margin: 0; }
+
+p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: end;
+  margin: 0.85rem 0;
+}
+
+label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 0.4rem;
+  font-size: 0.86rem;
+}
+
+input,
+select,
+button {
+  border: 1px solid #587aa4;
+  border-radius: 10px;
+  font: inherit;
+  background: #213653;
+  color: var(--text);
+  padding: 0.44rem 0.58rem;
+}
+
+input[type="range"] {
+  grid-column: 1 / -1;
+  width: 170px;
+  accent-color: #73efc0;
+}
+
+button {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.stats article {
+  border: 1px solid #4c6e95;
+  border-radius: 10px;
+  background: #1a2d47;
+  padding: 0.5rem;
+}
+
+.stats h2 {
+  font-size: 0.82rem;
+  color: #abc2df;
+}
+
+.stats p {
+  margin: 0.3rem 0 0;
+  color: #f6fbff;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 1px solid #4f719b;
+  border-radius: 12px;
+  background: #101b2b;
+}
+
+.legend {
+  margin-top: 0.7rem;
+}
+
+#legend {
+  margin-top: 0.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid #5a7fa9;
+  border-radius: 999px;
+  background: #1d314d;
+  padding: 0.24rem 0.55rem;
+  font-size: 0.8rem;
+}
+
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}

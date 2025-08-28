@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graph Coloring Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Graph Coloring Studio</h1>
+      <p>Generate random graphs and solve coloring with greedy, DSATUR, and backtracking search.</p>
+    </header>
+
+    <section class="controls">
+      <label>Nodes
+        <input id="nodes" type="range" min="6" max="38" value="16" />
+        <span id="nodesVal">16</span>
+      </label>
+      <label>Edge Density
+        <input id="density" type="range" min="0.08" max="0.6" value="0.22" step="0.01" />
+        <span id="densityVal">0.22</span>
+      </label>
+      <label>Algorithm
+        <select id="algorithm">
+          <option value="greedy">Greedy</option>
+          <option value="dsatur">DSATUR</option>
+          <option value="backtracking">Backtracking</option>
+        </select>
+      </label>
+      <button id="generate">Generate Graph</button>
+      <button id="solve">Solve Coloring</button>
+    </section>
+
+    <section class="stats">
+      <article><h2>Chromatic (found)</h2><p id="chromatic">--</p></article>
+      <article><h2>Edges</h2><p id="edges">--</p></article>
+      <article><h2>Conflicts</h2><p id="conflicts">--</p></article>
+      <article><h2>Solve Time</h2><p id="time">--</p></article>
+    </section>
+
+    <canvas id="graph" width="1160" height="660"></canvas>
+
+    <section class="legend">
+      <h2>Legend</h2>
+      <div id="legend"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
